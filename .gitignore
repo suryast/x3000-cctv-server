@@ -1,0 +1,36 @@
+# Everything is ignored except what is listed here, so that footage, passwords
+# and settings cannot be committed by accident.
+*
+!.gitignore
+!README.md
+!recorder/
+!recorder/SETUP.md
+!recorder/settings.sh
+!recorder/start.sh
+!recorder/viewer.sh.example
+!recorder/record.py
+!recorder/watch.py
+!recorder/person.py
+!viewer/
+!viewer/viewer.py
+!tests/
+!tests/run.sh
+!tests/requirements.txt
+!tests/coveragerc
+!tests/test_viewer.py
+!tests/test_recorder.py
+!.github/
+!.github/workflows/
+!.github/workflows/tests.yml
+!AGENTS.md
+!LICENSE
+!docs/logo.svg
+!docs/
+!docs/how-it-works.svg
+!viewer/design/
+!viewer/design/README.md
+!viewer/design/tokens.css
+!viewer/design/components.css
+!viewer/design/fonts/
+!viewer/design/fonts/*.woff2
+!viewer/design/fonts/OFL-*.txt

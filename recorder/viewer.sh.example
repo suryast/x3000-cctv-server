@@ -1,0 +1,18 @@
+#!/bin/sh
+# Starts the viewer, replacing one that this script started before. Copy to
+# viewer.sh beside start.sh, fill in the three settings and `chmod +x viewer.sh`;
+# start.sh then runs it on start and restart. `start.sh stop` leaves the viewer
+# running. git ignores viewer.sh.
+cd "$(dirname "$0")" || exit 1
+
+export TZ=Area/City                                # your time zone (needs tzdata)
+export VIEWER_PASSWORD_FILE=/path/to/viewer-password
+export RECORDINGS=/mnt/recordings
+VIEWER=../viewer/viewer.py                         # where viewer.py is
+
+if [ -f viewer.pid ] && grep -qa 'viewer\.py' "/proc/$(cat viewer.pid)/cmdline" 2>/dev/null; then
+    kill "$(cat viewer.pid)"
+    sleep 1
+fi
+setsid nohup python3 "$VIEWER" >>viewer.log 2>&1 </dev/null &
+echo $! >viewer.pid

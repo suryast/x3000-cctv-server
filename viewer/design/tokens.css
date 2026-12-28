@@ -1,0 +1,60 @@
+/* Design tokens from the Yumday design system: neo-brutalist, light only.
+   Components use only these names. */
+
+@font-face { font-family: "Archivo Black"; font-weight: 400; font-display: swap; src: url(/font/archivo-black.woff2) format("woff2"); }
+@font-face { font-family: "Space Grotesk"; font-weight: 400; font-display: swap; src: url(/font/space-grotesk-400.woff2) format("woff2"); }
+@font-face { font-family: "Space Grotesk"; font-weight: 500; font-display: swap; src: url(/font/space-grotesk-500.woff2) format("woff2"); }
+@font-face { font-family: "Space Grotesk"; font-weight: 700; font-display: swap; src: url(/font/space-grotesk-700.woff2) format("woff2"); }
+
+:root {
+  color-scheme: light;
+
+  --violet-300: #918efa;
+  --ink: #000000;
+  --paper: #ffffff;
+  --cream: #fff9ee;
+
+  --surface-page: var(--cream);
+  --surface-card: var(--paper);
+  --text-body: var(--ink);
+  --accent-primary: var(--violet-300);
+  --accent-secondary: #ffe500;
+  --state-danger: #fa7a7a;
+  --state-warning: #ff965b;
+
+  --day-mon: #a8a6ff;
+  --day-tue: #ffa6f6;
+  --day-wed: #ffc29f;
+  --day-thu: #b8ff9f;
+  --day-fri: #a6faff;
+  --day-sat: #fff066;
+  --day-sun: #ff9f9f;
+
+  --border-thin: 2px solid var(--ink);
+  --border-thick: 3px solid var(--ink);
+  --shadow-1: 2px 2px 0 0 var(--ink);
+  --shadow-2: 4px 4px 0 0 var(--ink);
+
+  --font-display: "Archivo Black", "Arial Black", sans-serif;
+  --font-body: "Space Grotesk", "Helvetica Neue", Arial, sans-serif;
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-xl: 22px;
+  --text-2xl: 28px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-pill: 999px;
+
+  --tap: 44px;             /* smallest height of anything you press */
+  --page-width: 960px;
+  --card-min: 160px;
+}

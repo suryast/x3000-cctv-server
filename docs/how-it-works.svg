@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="330" viewBox="0 0 760 330" role="img" aria-labelledby="t d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+<title id="t">How the Mini CCTV server works</title>
+<desc id="d">The camera streams video over home Wi-Fi to the recorder. The recorder writes full video and a clip of each person to an external drive and deletes old files. The viewer only reads the drive and shows the recordings in a browser at home. The recorder and viewer run in one Alpine Linux container.</desc>
+<style>
+.bg { fill: #f6f7f9; stroke: #d5dae0; }
+.box { fill: #ffffff; stroke: #59636e; stroke-width: 1.5; }
+.own { fill: #ffffff; stroke: #0b62c4; stroke-width: 2; }
+.group { fill: none; stroke: #59636e; stroke-width: 1.5; stroke-dasharray: 6 4; }
+.h { fill: #1b1f24; font-size: 16px; font-weight: 600; }
+.s { fill: #59636e; font-size: 13px; }
+.line { fill: none; stroke: #59636e; stroke-width: 2; }
+.head { fill: #59636e; }
+@media (prefers-color-scheme: dark) {
+  .bg { fill: #0f1216; stroke: #2e353e; }
+  .box { fill: #181c22; stroke: #9aa5b1; }
+  .own { fill: #181c22; stroke: #6cb0ff; }
+  .group { stroke: #9aa5b1; }
+  .h { fill: #eceff3; }
+  .s { fill: #9aa5b1; }
+  .line { stroke: #9aa5b1; }
+  .head { fill: #9aa5b1; }
+}
+</style>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path class="head" d="M0 0L10 5L0 10z"/></marker>
+</defs>
+<rect class="bg" x="0.5" y="0.5" width="759" height="329" rx="12"/>
+
+<g text-anchor="middle">
+<rect class="group" x="200" y="24" width="360" height="282" rx="12"/>
+<text class="s" x="380" y="47">Alpine Linux container</text>
+
+<rect class="box" x="24" y="66" width="130" height="84" rx="10"/>
+<text class="h" x="89" y="102">Camera</text>
+<text class="s" x="89" y="125">live video</text>
+
+<path class="line" d="M154 108H220" marker-end="url(#a)"/>
+<text class="s" x="177" y="98">Wi-Fi</text>
+
+<rect class="own" x="224" y="66" width="312" height="84" rx="10"/>
+<text class="h" x="380" y="98">recorder/</text>
+<text class="s" x="380" y="120">finds people, saves clips and full video,</text>
+<text class="s" x="380" y="137">deletes old files</text>
+
+<path class="line" d="M380 150V198" marker-end="url(#a)"/>
+<text class="s" x="408" y="179">writes</text>
+
+<rect class="box" x="224" y="202" width="140" height="84" rx="10"/>
+<text class="h" x="294" y="238">Drive</text>
+<text class="s" x="294" y="261">clips/ and full/</text>
+
+<path class="line" d="M364 244H412" marker-end="url(#a)"/>
+<text class="s" x="388" y="234">reads</text>
+
+<rect class="own" x="416" y="202" width="120" height="84" rx="10"/>
+<text class="h" x="476" y="238">viewer/</text>
+<text class="s" x="476" y="261">web app</text>
+
+<path class="line" d="M536 244H602" marker-end="url(#a)"/>
+
+<rect class="box" x="606" y="202" width="130" height="84" rx="10"/>
+<text class="h" x="671" y="238">Browser</text>
+<text class="s" x="671" y="261">at home</text>
+</g>
+</svg>
